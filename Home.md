@@ -5,3 +5,4 @@ Learning MEAN stack development from A - Z, while creating web application for h
 Just starting
 ## Contributors
 * Rachol
+* WatchfulLikeACrane

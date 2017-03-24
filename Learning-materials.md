@@ -1,0 +1,7 @@
+# Basic tutorials
+## General knowledge
+* Angular 2 In 60 Minutes https://www.youtube.com/watch?v=-zW1zHqsdyc
+* MEAN Stack Front To Back https://www.youtube.com/playlist?list=PLillGF-RfqbZMNtaOXJQiDebNXjVapWPZ
+# Advanced tutorials
+## Testing
+* Angular TESTING https://angular.io/docs/ts/latest/guide/testing.html

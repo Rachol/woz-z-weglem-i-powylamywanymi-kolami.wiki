@@ -1,0 +1,27 @@
+# Prerequisites
+1. Install Git for Windows (Use default settings)
+	* Download: https://git-scm.com/download/win
+2. Install Node.js
+	* Download: https://nodejs.org/en/download/
+3. Install MongoDB Community Edition
+	* Instructions: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
+	* Download: https://www.mongodb.com/download-center#community
+4. Clone this Git repository (From now one, I recommend to use Git Bash for any command line usage)
+5. Install needed modules inside the project root directory
+	* npm install
+6. Install nodemon, if not already installed
+	* npm install -g nodemon
+7. Instal angular cli
+	* npm install -g angular-cli
+
+# Running server and client side
+1. Run the server side
+	* nodemon
+2. Run the client side
+	* ng serve
+
+# Useful tools
+* brackets.io ( IDE )
+* Postman extension for chrome ( REST API testing)
+* RoboMongo (MongoDB GUI)
+* http://jsonplaceholder.typicode.com/ (Fake Onlilne REST API for Testing and Prototyping)

@@ -16,7 +16,7 @@
 7. Install nodemon, if not already installed
 	* npm install -g nodemon
 8. Instal angular cli
-	* npm install -g angular-cli
+	* npm install -g @angular/cli@latest
 
 # Running server and client side
 1. Run the server side

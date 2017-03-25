@@ -13,6 +13,13 @@ This is to ensure that:
 * all required files are created (ts, spec.ts) with basic/initial structure
 
 **When creating a service, it is necessary to manually import it inside app.module.ts file and also add it to the list of providers.** 
+## Creating guards
+To create new guard, go to **guards folder** and type:
+`ng g guard <guard name>`
+This is to ensure that:
+* all required files are created (ts, spec.ts) with basic/initial structure
+
+**When creating a guard, it is necessary to manually import it inside app.module.ts file and also add it to the list of providers.** 
 
 ## Adding new dependencies
 Dependencies shall be entirely handled inside package.json files. There are 2 files that handle dependencies currently:

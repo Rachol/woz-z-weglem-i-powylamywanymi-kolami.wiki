@@ -24,6 +24,12 @@
 2. Run the client side
 	* ng serve
 
+# Build/Bundle application
+1. Build the angular application
+	* ng build
+2. Run the server side (built angular application resides on the server side)
+	* ng serve
+
 # Useful tools
 * brackets.io ( IDE )
 * Postman extension for chrome ( REST API testing)

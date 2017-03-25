@@ -8,6 +8,6 @@ This is to ensure that:
 * all above files are under folder named after the name of the component
 ## Creating services
 To create new service, go to service folder and type:
-'ng g service <service name>'
+`ng g service <service name>`
 This is to ensure that:
 * all required files are created (ts, spec.ts) with basic/initial structure

@@ -9,9 +9,13 @@
 4. Clone this Git repository (From now one, I recommend to use Git Bash for any command line usage)
 5. Install needed modules inside the project root directory
 	* npm install
-6. Install nodemon, if not already installed
+6. Install needed modules for angular source
+	* cd angular-src
+	* npm install
+	* cd ..
+7. Install nodemon, if not already installed
 	* npm install -g nodemon
-7. Instal angular cli
+8. Instal angular cli
 	* npm install -g angular-cli
 
 # Running server and client side

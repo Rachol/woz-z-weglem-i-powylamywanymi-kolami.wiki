@@ -1,4 +1,4 @@
-The scope 1 focuses only on the essential functionalities; possible to be implemented within the following few months and yet complex enough to allow for the sufficient MEAN stack trial. 
+The scope of stage 1 focuses only on the essential functionalities; possible to be implemented within the following few months and yet complex enough to allow for the sufficient MEAN stack trial. 
 
 Goal: A web application allowing a registered user for adding a series of interest points (location, pictures, ...) to the map and represent the progress of his/her journey.  
 

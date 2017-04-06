@@ -26,6 +26,6 @@ Dependencies shall be entirely handled inside package.json files. There are 2 fi
 * <root folder>/package.json (used by the server side)
 * <root folder>/angular-src/package.json (used be the client side)
 
-**Don't ever install node packages individually for the project, edit one of the package.json files and run `npm install` from the same folder instead**
+**Always run "npm install <package name> --save-dev" in the correct folder, to have the package added automatically to package.json file **
 
 **When adding dependencies for the angular-src, remember to manually import it inside app.module.ts file and also add it to the list of providers.**

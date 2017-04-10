@@ -7,8 +7,11 @@
 	* Instructions: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/
 	* Download: https://www.mongodb.com/download-center#community
 4. Clone this Git repository (From now one, I recommend to use Git Bash for any command line usage)
-5. Install needed modules inside the project root directory
+5. Install needed modules for the server side
+	* cd server-src
 	* npm install
+	* typings install
+	* cd ..
 6. Install needed modules for angular source
 	* cd angular-src
 	* npm install

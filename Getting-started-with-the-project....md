@@ -10,6 +10,7 @@
 5. Install needed modules for the server side
 	* cd server-src
 	* npm install
+	* npm install typings --global
 	* typings install
 	* cd ..
 6. Install needed modules for angular source
@@ -23,7 +24,7 @@
 
 # Running server and client side
 1. Run the server side
-	* nodemon
+	* npm start
 2. Run the client side
 	* ng serve
 
